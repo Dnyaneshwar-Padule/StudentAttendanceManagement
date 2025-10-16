@@ -1,0 +1,708 @@
+**I-Scheme**
+
+1=Mechanical Engineering
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22202: Applied Science
+		22203: Applied Mechanics
+		22206: Applied Mathematics
+		22207: Engineering Drawing
+	SY
+	Third Semester
+		22306: Strength of Materials
+		22310: Basic Electrical and Electronics Engineering
+		22337: Thermal Engineering
+		22341: Mechanical Working Drawing
+		22342: Engineering Metrology
+	Fourth Semester
+		22438: Fluid Mechanics and Machinery
+		22443: Manufacturing Processes
+		22445: Theory of Machines
+		22446: Mechanical Engineering Measurement
+		22447: Environmental Studies
+	TY
+	Fifth Semester
+		22509: Management
+		22562: Power Engineering and Refrigeration
+		22563: Advanced Manufacturing Processes
+		22564: Elements of Machine Design
+		22565: Tool Engineering
+		22566: Power Plant Engineering
+	Sixth Semester
+		22652: Emerging Trends in Mechanical Engineering
+		22655: Industrial Hydraulics and Pneumatics
+		22656: Hydraulic and Pneumatic Controls
+		22657: Automotive Electrical and Electronic Systems
+		22658: Computer Integrated Manufacturing
+		22660: Renewable Energy Technologies
+		22661: Refrigeration and Air Conditioning
+
+2=Civil Engineering
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22201: Engineering Mathematics
+		22202: Applied Science
+		22203: Applied Mechanics
+		22204: Engineering Graphics
+		22205: Engineering Workshop Practice
+	SY	
+	Third Semester
+		22301: Engineering Mechanics
+		22302: Strength of Materials
+		22303: Thermal Engineering
+		22304: Basic Electrical and Electronics Engineering
+		22305: Mechanical Engineering Materials
+	Fourth Semester
+		22401: Manufacturing Processes
+		22402: Fluid Mechanics and Machinery
+		22403: Thermal Engineering
+		22404: Theory of Machines
+		22405: Electrical Engineering
+	TY
+	Fifth Semester
+		22501: Water Resource Engineering
+		22502: Design of Steel and RCC Structures
+		22503: Estimating and Costing
+		22504: Public Health Engineering
+		22505: Rural Development
+		22506: Energy Conservation and Green Building
+		22507: Traffic Engineering
+		22508: Precast and Pre-stressed Concrete
+	Sixth Semester
+		22509: Management
+		22601: Contracts and Accounts
+		22602: Maintenance and Repairs of Structures
+		22603: Emerging Trends in Civil Engineering
+		22604: Building Services
+		22605: Environmental Engineering
+		22606: Foundation Engineering
+		22607: Structural Design
+
+3=Automobile Engineering
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22202: Applied Science
+		22206: Applied Mathematics
+		22203: Applied Mechanics
+		22207: Engineering Drawing
+	SY
+	Third Semester
+		22306: Strength of Materials
+		22307: Materials and Manufacturing Processes
+		22308: Automobile Engines
+		22309: Automobile Transmission System
+		22310: Basic Electrical and Electronics Engineering
+	Fourth Semester
+		22438: Theory of Machines
+		22439: Automobile Manufacturing Processes
+		22440: Advanced Automobile Engines
+		22441: Heat Power Engineering
+		22442: Automobile Systems and Body Engineering
+	TY
+	Fifth Semester
+		22447: Environmental Studies
+		22557: Transport Management and Motor Vehicle Act
+		22558: Automobile Component Design
+		22559: Two and Three Wheeler Technologies
+		22560: Motor Vehicle Insurance and Valuation
+		22561: Automobile Body Engineering and Safety
+	Sixth Semester
+		22065: Vehicle System Maintenance
+		22509: Management
+		22650: Hydraulic and Pneumatic Controls
+		22651: Automotive Electrical and Electronics Systems
+		22652: Emerging Trends in Mechanical Engineering
+		22653: Automobile Air Conditioning
+		22654: Autotronics
+
+4=Electrical Engineering
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22210: Applied Mathematics
+		22212: Fundamentals of Electrical Engineering
+		22213: Elements of Electronics
+		22214: Basic Mechanical Engineering
+	SY
+	Third Semester
+		22324: Electrical Machines
+		22325: Network Theory
+		22326: Analog Electronics
+		22327: Digital Electronics
+		22328: Control Systems
+	Fourth Semester
+		22418: Electric Motors and Transformers
+		22419: Electrical Power Transmission and Distribution
+		22420: Industrial Measurements
+		22421: Digital Electronics and Microcontroller Applications
+		22447: Environmental Studies
+	TY
+	Fifth Semester
+		22509: Management
+		22523: Industrial AC Machines
+		22524: Switchgear and Protection
+		22525: Energy Conservation and Audit
+		22526: Electrical Estimation and Costing
+		22527: Utilization of Electrical Energy
+		22528: Power System Operation and Control
+		22529: Emerging Trends in Electrical Engineering
+		22530: Electric Substation Practices
+	Sixth Semester
+		22625: Electrical Machine Design
+		22626: Power Electronics
+		22627: Control System Design
+		22628: Renewable Energy Sources
+		22629: Electrical Safety and Maintenance
+		22632: Advanced Microcontroller Applications
+		22633: Electric Vehicle Technology
+
+5=Computer Engineering
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22215: Programming in C
+		22224: Applied Mathematics
+		22225: Basic Electronics
+		22226: Elements of Electrical Engineering
+	SY
+	Third Semester
+		22316: Object Oriented Programming using C++
+		22317: Data Structure using 'C'
+		22318: Computer Graphics
+		22319: Database Management System
+		22320: Digital Techniques
+	Fourth Semester
+		22412: Java Programming
+		22413: Software Engineering
+		22414: Data Communication and Computer Network
+		22415: Microprocessor
+	TY
+	Fifth Semester
+		22447: Environmental Studies
+		22516: Operating System
+		22517: Advanced Java Programming
+		22518: Software Testing
+		22519: Client Side Scripting
+		22520: Advanced Computer Network
+		22521: Advanced Database Management System
+	Sixth Semester
+		22509: Management
+		22616: Programming with Python
+		22617: Mobile Application Development
+		22618: Emerging Trends in Computer Engineering
+		22619: Web-Based Application Development with PHP
+		22620: Network and Information Security
+		22621: Data Warehousing and Mining Techniques
+
+6=Electronics and Telecommunication Engineering 
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22210: Applied Mathematics
+		22215: Elements of Electrical Engineering
+		22216: Basic Electronics
+		22217: Electronic Engineering Materials
+		22218: C Programming Language
+	SY
+	Third Semester
+		22320: Digital Techniques
+		22329: Applied Electronics
+		22330: Electric Circuits and Networks
+		22333: Electronics Measurement and Instrumentation
+		22334: Principles of Electronic Communication
+	Fourth Semester
+		22423: Linear Integrated Circuits
+		22425: Microcontroller and Applications
+		22426: Basic Power Electronics
+		22427: Industrial Transducers
+		22428: Consumer Electronics
+	TY
+	Fifth Semester
+		22447: Environmental Studies
+		22531: Control Systems and PLC
+		22532: Embedded Systems
+		22533: Mobile and Wireless Communication
+		22534: Industrial Automation
+		22535: Microwave and RADAR
+	Sixth Semester
+		22509: Management
+		22634: Computer Network and Data Communication
+		22636: Emerging Trends in Electronics
+		22643: Mechatronics
+		22647: Optical Network and Satellite Communication
+
+7=Industrial Electronics Engineering 
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22210: Applied Mathematics
+		22216: Basic Electronics
+		22215: Elements of Electrical Engineering
+		22226: Programming in C
+	SY
+	Third Semester
+		22320: Digital Techniques
+		22326: Applied Electronics
+		22329: Electric Circuits and Networks
+		22330: Electronics Measurement and Instrumentation
+		22331: Principles of Electronic Communication
+	Fourth Semester
+		22420: Industrial Measurement
+		22423: Linear Integrated Circuit
+		22429: Microcontroller and Applications
+		22430: Basic Power Electronics
+		22431: Digital Communication System
+	TY
+	Fifth Semester
+		22447: Environmental Studies
+		22537: Microcontroller and Applications
+		22538: AC and DC Drives
+		22539: Data Communication Techniques
+		22540: Power Electronics in Wind and Solar System
+	Sixth Semester
+		22509: Management
+		22532: Embedded Systems
+		22636: Emerging Trends in Electronics
+		22639: PLC and SCADA
+		22643: Mechatronics
+
+8=Production Technology
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22206: Manufacturing Processes
+		22203: Engineering Materials
+		22208: Quality Control and Assurance
+		22207: Product Design and Development.
+	SY
+	Third Semester
+		22306: Strength of Materials
+		22337: Automobile Engine
+		22338: Basic Electrical and Electronics Engineering
+		22344: Digital Techniques
+		22345: Applied Electronics
+	Fourth Semester
+		22447: Environmental Studies
+		22448: Theory of Machines
+		22449: Automobile Manufacturing Processes
+		22450: Advanced Automobile Engines
+		22451: Heat Power Engineering
+	TY
+	Fifth Semester
+		22564: Elements of Machine Design
+		22567: Automotive Electrical and Electronics Systems
+		22568: Vehicle System Maintenance
+		22569: Hydraulic and Pneumatic Controls
+		22570: Emerging Trends in Mechanical Engineering
+	Sixth Semester
+		22509: Management
+		22565: Tool Engineering 
+		22652: Emerging Trends in Mechanical Engineering
+		22662: Vehicle System Maintenance
+		22664: Automotive Electrical and Electronics Systems
+
+9=Information Technology
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22224: Applied Mathematics
+		22225: Basic Electronics
+		22226: Programming in C
+		22215: Elements of Electrical Engineering
+	SY
+	Third Semester
+		22316: Object Oriented Programming Using C++
+		22317: Data Structure Using C
+		22321: Principles of Database Management Systems
+		22322: Data Communication
+		22323: Digital Techniques and Microprocessor
+	Fourth Semester
+		22412: Java Programming
+		22413: Software Engineering
+		22416: Data Communication and Computer Network
+		22417: Information Security
+	TY
+	Fifth Semester
+		22447: Environmental Studies
+		22516: Operating Systems
+		22517: Advanced Java Programming
+		22518: Client Side Scripting Language (Elective)
+		22519: Advanced Computer Network (Elective)
+		22520: Open Source Operating Systems & Scripting Language (Elective)
+		22522: Software Engineering.
+	Sixth Semester
+		22509: Management
+		22617: Mobile Application Development
+		22618: Emerging Trends in Computer Engineering
+		22619: Web Based Application Development with PHP
+		22620: Network and Information Security
+		22622: Wireless and Mobile Network
+		22624: Cloud Computing
+
+10=Chemical Engineering
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22203: Applied Mechanics
+		22206: Applied Mathematics
+		22231: Chemical Process Technology
+		22233: Chemical Engineering Thermodynamics
+	SY
+	Third Semester
+		22311: Plant Utilities
+		22312: Plant Economics and Energy Management
+		22313: Mechanical Operations
+		22314: Technology of Inorganic Chemicals
+		22315: Industrial Stoichiometry
+	Fourth Semester
+		22406: Chemical Engineering Thermodynamics
+		22407: Chemical Process Instrumentation and Control
+		22408: Industrial Safety and Maintenance
+		22409: Fluid Flow Operations
+		22410: Technology of Organic Chemicals
+	TY
+	Fifth Semester
+		22509: Management
+		22510: Heat Transfer Operations
+		22511: Environmental Technology
+		22512: Chemical Reaction Engineering
+		22513: Membrane Technology
+		22514: Renewable Energy Technologies
+		22515: Numerical Methods in Chemical Engineering
+	Sixth Semester
+		22608: Chemical Engineering Drawing
+		22609: Mass Transfer Operation
+		22610: Polymer Technology
+		22611: Petroleum and Petrochemical Technology
+		22612: Piping in Chemical Engineering
+		22613: Food and Beverages Technology
+		22614: Pharmaceutical Technology
+		22615: Fertilizer Technology
+
+
+11=Textile Technology
+	FY
+	First Semester
+		22101: English
+		22102: Basic Science
+		22103: Basic Mathematics
+	Second Semester
+		22234: Yarn Formation I
+		22239: Fabric Formation I
+		22240: Chemical Processing of Textiles I
+		22241: Textile Testing and Instruments I
+		22242: Applied Mechanics
+	SY
+	Third Semester
+		22365: Yarn Formation II
+		22366: Fabric Formation II
+		22367: Chemical Processing of Textiles II
+		22368: Textile Testing and Instruments II
+		22369: Textile Engineering
+	Fourth Semester
+		22461: Synthetics Substrates
+		22462: Dyeing of Natural Substrates
+		22463: Printing of Natural Substrates
+		22464: Principles of Weaving
+		22465: Fabric Formation
+	TY
+	Fifth Semester
+		22575: Textile Finishing
+		22576: Garment Manufacturing Technology
+		22577: Textile Quality Control
+		22578: Textile Marketing and Merchandising
+		22579: Advanced Fabric Structure
+	Sixth Semester
+		22670: Textile Process Planning and Management
+		22672: Computer Aided Color Science
+		22673: Advanced Textile Processing
+		22674: Quality Control in Textiles
+
+
+
+**K-Scheme**
+1=Mechanical Engineering
+	FY
+	First Semester
+		311302: BASIC MATHEMATICS
+		311305: BASIC SCIENCE
+		311303: COMMUNICATION SKILLS (ENGLISH)
+		311006: ENGINEERING GRAPHICS
+		311005: ENGINEERING WORKSHOP PRACTICE
+		311001: FUNDAMENTALS OF ICT
+		311003: YOGA AND MEDITATION
+	Second Semester
+		312002: PROFESSIONAL COMMUNICATION
+		312003: SOCIAL AND LIFE SKILLS
+		312301: APPLIED MATHEMATICS
+		312308: APPLIED SCIENCE
+		312311: ENGINEERING DRAWING
+		312312: ENGINEERING MECHANICS
+		312313: MANUFACTURING TECHNOLOGY
+	SY
+	Third Semester
+		313308: STRENGTH OF MATERIALS
+		313309: FLUID MECHANICS AND MACHINERY
+		313310: THERMAL ENGINEERING
+		313311: PRODUCTION DRAWING
+		312020: BASIC ELECTRICAL AND ELECTRONICS
+		313002: ESSENCE OF INDIAN CONSTITUTION
+		313006: COMPUTER AIDED DRAFTING
+		313007: FUNDAMENTALS OF PYTHON PROGRAMMING
+	Fourth Semester
+		314301: ENVIRONMENTAL EDUCATION AND SUSTAINABILITY
+		313313: THEORY OF MACHINES
+		313316: METROLOGY AND MEASUREMENT
+		313317: MECHANICAL ENGINEERING MATERIALS
+		314340: PRODUCTION PROCESSES
+		314014: ENTREPRENEURSHIP DEVELOPMENT AND STARTUPS
+		314017: BASICS OF MECHATRONICS
+		314018: CNC PROGRAMMING
+
+
+2=Civil Engineering
+	FY
+	First Semester
+		311302: BASIC MATHEMATICS
+		311305: BASIC SCIENCE
+		311303: COMMUNICATION SKILLS (ENGLISH)
+		311006: ENGINEERING GRAPHICS
+		311010: CIVIL ENGINEERING WORKSHOP
+		311001: FUNDAMENTALS OF ICT
+		311003: YOGA AND MEDITATION
+	Second Semester
+		312002: PROFESSIONALCOMMUNICATION
+		312003: SOCIALANDLIFESKILLS
+		312301: APPLIEDMATHEMATICS
+		312308: APPLIEDSCIENCE
+		312312: ENGINEERINGMECHANICS
+		312338: BUILDINGMATERIALANDCONSTRUCTION
+		312339: SURVEYING
+	SY
+ 	Third Semester
+		313308: STRENGTH OF MATERIALS
+		313321: ADVANCED SURVEYING
+		313322: CONCRETE TECHNOLOGY
+		313323: HIGHWAY ENGINEERING
+		313002: ESSENCE OF INDIAN CONSTITUTION
+		313009: BUILDING PLANNING & DRAWING WITH CAD
+		313010: CONSTRUCTION MANAGEMENT
+	Fourth Semester
+		314301: ENVIRONMENTAL EDUCATION AND SUSTAINABILITY
+		314312: RAILWAY, BRIDGE AND TUNNEL ENGINEERING
+		314303: HYDRAULICS
+		314313: ESTIMATING, COSTING AND VALUATION
+		314314: WATER AND WASTEWATER ENGINEERING
+		314315: GEOTECHNICAL ENGINEERING
+
+
+4=Electrical Engineering
+	FY
+	 First Semester
+		311302: BASIC MATHEMATICS
+		311305: BASIC SCIENCE
+		311303: COMMUNICATION SKILLS (ENGLISH)
+		311006: ENGINEERING GRAPHICS
+		311005: ENGINEERING WORKSHOP PRACTICE
+		311001: FUNDAMENTALS OF ICT
+		311003: YOGA AND MEDITATION
+	Second Semester
+		312002: PROFESSIONAL COMMUNICATION
+		312003: SOCIAL AND LIFE SKILLS
+		312006: BASIC MECHANICAL ENGINEERING
+		312301: APPLIED MATHEMATICS
+		312308: APPLIED SCIENCE
+		312309: ELEMENTS OF ELECTRONICS
+		312310: FUNDAMENTAL OF ELECTRICAL ENGINEERING
+	SY
+	Third Semester
+		313332: ELECTRICAL CIRCUITS AND NETWORK
+		313333: ELECTRICAL POWER GENERATION,TRANSMISSION AND DISTRIBUTION
+		313334: ELECTRICAL AND ELECTRONIC MEASUREMENT
+		313335: FUNDAMENTALS OF POWER ELECTRONICS
+		313002: ESSENCE OF INDIAN CONSTITUTION
+		313015: ELECTRICAL MATERIAL AND WIRING PRACTICE
+	Fourth Semester
+		314301: ENVIRONMENTAL EDUCATION AND SUSTAINABILITY
+		314322: D.C. MACHINES AND TRANSFORMERS
+		314323: UTILIZATION OF ELECTRICAL ENERGY
+		314324: DIGITAL ELECTRONICS AND MICROCONTROLLER APPLICATIONS
+		314325: ELECTRICAL ESTIMATING AND CONTRACTING
+		314008: COMPUTER AIDED DRAWING AND SIMULATION
+		
+
+5=Computer Engineering
+	FY
+	First Semester
+		311302: BASIC MATHEMATICS
+		311305: BASIC SCIENCE
+		311303: COMMUNICATION SKILLS (ENGLISH)
+		311008: ENGINEERING GRAPHICS
+		311002: ENGINEERING WORKSHOP PRACTICE
+		311001: FUNDAMENTALS OF ICT
+		311003: YOGA AND MEDITATION
+	Second Semester
+		312001: LINUX BASICS
+		312002: PROFESSIONAL COMMUNICATION
+		312003: SOCIAL AND LIFE SKILLS
+		312004: WEB PAGE DESIGNING
+		312301: APPLIED MATHEMATICS
+		312302: BASIC ELECTRICAL AND ELECTRONICS ENGINEERING
+		312303: PROGRAMMING IN C
+	SY
+	Third Semester
+		313301: DATA STRUCTURE USING C
+		313302:DATABASE MANAGEMENT SYSTEM
+		313303:DIGITAL TECHNIQUES
+		313304:OBJECT ORIENTED PROGRAMMING USING C++
+		313001:COMPUTER GRAPHICS
+		313002: ESSENCE OF INDIAN CONSTITUTION
+	Fourth Semester
+		314301: ENVIRONMENTAL EDUCATION AND SUSTAINABILITY
+		314317: JAVA PROGRAMMING
+		314318: DATA COMMUNICATION AND COMPUTER NETWORK
+		314321: MICROPROCESSOR PROGRAMMING
+		314004: PYTHON PROGRAMMING
+		314005: UI UX DESIGN
+
+
+6=Electronics and Telecommunication Engineering
+	FY
+	First Semester
+		311302: BASIC MATHEMATICS
+		311305: BASIC SCIENCE
+		311303: COMMUNICATION SKILLS (ENGLISH)
+		311008: ENGINEERING GRAPHICS
+		311007: ENGINEERING WORKSHOP PRACTICE
+		311001: FUNDAMENTALS OF ICT
+		311003: YOGA AND MEDITATION
+	Second Semester
+		312002: PROFESSIONAL COMMUNICATION
+		312003: SOCIAL AND LIFE SKILLS
+		312008: ELECTRONICS WORKSHOP PRACTICE
+		312009: PROGRAMMING IN C LANGUAGE
+		312301: APPLIED MATHEMATICS
+		312314: BASIC ELECTRONICS
+		312315: ELEMENTS OF ELECTRICAL ENGINEERING
+		312316: ELECTRONIC MATERIALS AND COMPONENTS
+	SY
+	Third Semester
+		313303: DIGITAL TECHNIQUES
+		313324: ANALOG ELECTRONICS
+		313325: CIRCUITS & NETWORKS
+		313326: PRINCIPLES OF ELECTRONIC COMMUNICATION
+		313002: ESSENCE OF INDIAN CONSTITUTION
+		313011: BASIC PYTHON PROGRAMMING
+		313012: ELECTRONIC MEASUREMENTS & INSTRUMENTATION
+	Fourth Semester
+		314301: ENVIRONMENTAL EDUCATION AND SUSTAINABILITY
+		314326: DIGITAL COMMUNICATION SYSTEMS
+		314327: CONSUMER ELECTRONIC SYSTEMS
+		314328: MICROCONTROLLER & APPLICATIONS
+		314363: BASIC POWER ELECTRONICS
+		314009: ELECTRONIC EQUIPMENT MAINTENANCE & SIMULATION
+
+
+9=Information Technology
+	FY
+	First Semester
+		311302: BASIC MATHEMATICS
+		311305: BASIC SCIENCE
+		311303: COMMUNICATION SKILLS (ENGLISH)
+		311008: ENGINEERING GRAPHICS
+		311002: ENGINEERING WORKSHOP PRACTICE
+		311001: FUNDAMENTALS OF ICT
+		311003: YOGA AND MEDITATION
+	Second Semester
+		312001: LINUX BASICS
+		312002: PROFESSIONAL COMMUNICATION
+		312003: SOCIAL AND LIFE SKILLS
+		312004: WEB PAGE DESIGNING
+		312301: APPLIED MATHEMATICS
+		312302: BASIC ELECTRICAL AND ELECTRONICS ENGINEERING
+		312303: PROGRAMMING IN C
+	SY
+	Third Semester
+		313301: DATA STRUCTURE USING C
+		313302: DATABASE MANAGEMENT SYSTEM
+		313304: OBJECT ORIENTED PROGRAMMING USING C++
+		313305: DIGITAL TECHNIQUES AND MICROPROCESSORS
+		313002: ESSENCE OF INDIAN CONSTITUTION
+		313003: APPLIED MULTIMEDIA TECHNIQUES
+	
+	Fourth Semester
+		314301: ENVIRONMENTAL EDUCATION AND SUSTAINABILITY
+		314317: JAVA PROGRAMMING
+		314318: DATA COMMUNICATION AND COMPUTER NETWORK
+		314319: INFORMATION SECURITY
+		314004: PYTHON PROGRAMMING
+		314006: INTERNET OF THINGS
+	
+
+12=Artificial Intelligence and Machine Learning
+	FY
+	First Semester
+		311302: BASIC MATHEMATICS
+		311305: BASIC SCIENCE
+		311303: COMMUNICATION SKILLS (ENGLISH)
+		311006: ENGINEERING GRAPHICS
+		311005: ENGINEERING WORKSHOP PRACTICE
+		311001: FUNDAMENTALS OF ICT
+		311003: YOGA AND MEDITATION
+	Second Semester
+		312001: Linux Basic
+		312002: Professional Communication
+		312003: Social and Life Skills
+		312004: Web Page Designing
+		312301: Applied Mathematics
+		312302: Basic Electrical and Electronic
+		312303: Programming in C
+	SY
+	Third Semester
+		313302: Database Management System
+		313303: Digital Techniques
+		313002: Essence of the Indian Constitution
+		313306: Data Structure using Python
+		313307: Statistical Modelling for Machine Learning
+		313004: Data Story Telling and Visualization
+	Fourth Semester
+		314005: UI/UX Design
+		314301: Environmental Education and Sustainability
+		314317: Java programming
+		314318: Data Communication and Computer Network
+		314320: Mathematics for Machine Learning
+		314321: Microprocessor Programming
+
